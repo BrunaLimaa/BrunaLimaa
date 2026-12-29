@@ -9,13 +9,11 @@
 ## About me
 
 I study Computer Science at UFRGS (Universidade Federal do Rio Grande do Sul) in Porto Alegre, Brazil.
-I like working close to the machine (8086 assembly, C and C++), building small games and web apps,
-and machine learning, especially image segmentation.
 
 ## My site
 
-**[brunalimaa.github.io](https://brunalimaa.github.io/)** is my personal page, built as a small pink 8-bit platformer.
-It has an about page with a playable mini-game (Bug Hunt) and a personal agenda. Plain HTML, CSS and JavaScript, no frameworks.
+**[brunalimaa.github.io](https://brunalimaa.github.io/)** is my personal page.
+It has an about page with a playable mini-game and a personal agenda.
 
 ## CS Glossary
 
