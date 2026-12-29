@@ -8,7 +8,15 @@
 
 ## About me
 
-I study Computer Science at UFRGS (Universidade Federal do Rio Grande do Sul) in Porto Alegre, Brazil.
+I study Computer Science at UFRGS (Universidade Federal do Rio Grande do Sul) in Porto Alegre, Brazil,
+after a technical degree in Informatics at IFSUL.
+
+- Developer intern at SAP, in Big Data Fabric Services (software development rotation program).
+- Undergraduate research fellow at UFRGS, working on computer vision: image segmentation
+  (thresholding, edge-based, clustering) for astronomical data analysis, in Python.
+- Fundo Amanhã scholarship holder.
+- Before university: IT internships at IFSUL (research on scalable packet forwarding in IP networks)
+  and at the Municipal Government of Charqueadas.
 
 ## My site
 
@@ -44,7 +52,7 @@ Suggestions, corrections and topic requests are very welcome. Open an
 <p align="center">
   <a href="https://brunalimaa.github.io/">Website</a> ·
   <a href="https://brunalimaa.github.io/cs/">CS Glossary</a> ·
-  <a href="https://www.linkedin.com/in/bruna-lima-30a70b273/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/brunarblima/">LinkedIn</a>
 </p>
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:0ADB3F,11:08D265,22:06C98B,33:04BFB1,44:02B6D7,55:00ADFD,66:4082D7,77:8057B2,88:BF2B8C,99:FF0066,100:FF0066&height=120&section=footer"/>
