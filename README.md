@@ -28,7 +28,7 @@ Suggestions, corrections and topic requests are very welcome. Open an
 ## Languages and tools
 
 <div style="display: inline_block"><br>
-  <img align="center" alt="Skills" src="https://skillicons.dev/icons?i=js,html,css,php,mysql,c,cpp,java,python,bash,git,github">
+  <img align="center" alt="Skills" src="https://skillicons.dev/icons?i=js,html,css,php,mysql,c,cpp,java,python,go,bash,docker,kubernetes,git,github">
 </div>
 
 ## GitHub stats
