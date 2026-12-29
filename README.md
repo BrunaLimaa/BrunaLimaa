@@ -1,29 +1,39 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:0ADB3F,11:08D265,22:06C98B,33:04BFB1,44:02B6D7,55:00ADFD,66:4082D7,77:8057B2,88:BF2B8C,99:FF0066,100:FF0066&height=120&section=header"/>
 
-<h3 align="center">
-  Hello 👋 I'm Bruna Lima 👩‍💻
-</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2600&pause=2500&color=FF2E88&center=true&vCenter=true&width=600&height=60&lines=Hello%2C+I%27m+Bruna+Lima" alt="Hello, I'm Bruna Lima" />
+</p>
 
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
 
-<p align="center">
- Computer Science 🌐
-</p>
+## About me
 
-<img align="right" height="150" src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif"  />
+I study Computer Science at UFRGS (Universidade Federal do Rio Grande do Sul) in Porto Alegre, Brazil.
+I like working close to the machine (8086 assembly, C and C++), building small games and web apps,
+and machine learning, especially image segmentation.
 
-- 🎓 I am currently pursuing a degree in Computer Science at **UFRGS (Federal University of Rio Grande do Sul)**.  
-- 🚀 Passionate about technology and programming, I am always looking for opportunities to apply my knowledge and contribute to innovative projects and companies.  
-- ✨ I enjoy solving problems, working on open-source projects, and constantly learning new technologies.  
+## My site
 
+**[brunalimaa.github.io](https://brunalimaa.github.io/)** is my personal page, built as a small pink 8-bit platformer.
+It has an about page with a playable mini-game (Bug Hunt) and a personal agenda. Plain HTML, CSS and JavaScript, no frameworks.
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> Languages and Tools</b>
+## CS Glossary
+
+**[brunalimaa.github.io/cs](https://brunalimaa.github.io/cs/)** is a visual, interactive computer science glossary.
+Each topic has a short explanation with sources and a lab where you can poke at the algorithm step by step,
+starting with [binary search trees](https://brunalimaa.github.io/cs/data-structures/binary-search-tree/).
+It will grow one topic at a time: red-black trees, heaps, CPU scheduling, search in AI, machine learning and more.
+
+Suggestions, corrections and topic requests are very welcome. Open an
+[issue](https://github.com/BrunaLimaa/brunalimaa.github.io/issues) or message me on LinkedIn.
+
+## Languages and tools
 
 <div style="display: inline_block"><br>
-  <img align="center" alt="Skills" src="https://skillicons.dev/icons?i=js,html,css,php,mysql,c,cpp,java,bash,git,github">
+  <img align="center" alt="Skills" src="https://skillicons.dev/icons?i=js,html,css,php,mysql,c,cpp,java,python,bash,git,github">
 </div>
 
-## 📊 <b>GitHub Stats</b>
+## GitHub stats
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=BrunaLimaa&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="Stats Graph" />
@@ -33,10 +43,10 @@
 
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
 
-<p align="center">✨ Always learning, growing, and coding! Let's build something amazing together. Feel free to connect with me! 🚀💡</p>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/bruna-lima-30a70b273/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/124924248/218575757-34fdcb51-ec06-4fc9-94d6-cfe7d764617e.gif" alt="https://www.linkedin.com/in/enzo-gabriel-60963125b/" height="40" width="40" /></a>
-</div>
+<p align="center">
+  <a href="https://brunalimaa.github.io/">Website</a> ·
+  <a href="https://brunalimaa.github.io/cs/">CS Glossary</a> ·
+  <a href="https://www.linkedin.com/in/bruna-lima-30a70b273/">LinkedIn</a>
+</p>
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:0ADB3F,11:08D265,22:06C98B,33:04BFB1,44:02B6D7,55:00ADFD,66:4082D7,77:8057B2,88:BF2B8C,99:FF0066,100:FF0066&height=120&section=footer"/>
