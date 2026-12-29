@@ -8,15 +8,9 @@
 
 ## About me
 
-I study Computer Science at UFRGS (Universidade Federal do Rio Grande do Sul) in Porto Alegre, Brazil,
-after a technical degree in Informatics at IFSUL.
-
-- Developer intern at SAP, in Big Data Fabric Services (software development rotation program).
-- Undergraduate research fellow at UFRGS, working on computer vision: image segmentation
-  (thresholding, edge-based, clustering) for astronomical data analysis, in Python.
-- Fundo Amanhã scholarship holder.
-- Before university: IT internships at IFSUL (research on scalable packet forwarding in IP networks)
-  and at the Municipal Government of Charqueadas.
+I study Computer Science at UFRGS. 
+I am also currently a software development intern at SAP and an undergraduate research fellow.
+I have a strong interest in computer vision, machine learning and infrastructure. 
 
 ## My site
 
@@ -42,7 +36,6 @@ Suggestions, corrections and topic requests are very welcome. Open an
 ## GitHub stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BrunaLimaa&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="Stats Graph" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=BrunaLimaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="Languages Graph" />
   <img src="https://streak-stats.demolab.com?user=BrunaLimaa&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="Streak Graph" />
 </div>
