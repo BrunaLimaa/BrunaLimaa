@@ -1,5 +1,3 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:0ADB3F,11:08D265,22:06C98B,33:04BFB1,44:02B6D7,55:00ADFD,66:4082D7,77:8057B2,88:BF2B8C,99:FF0066,100:FF0066&height=120&section=header"/>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2600&pause=2500&color=FF2E88&center=true&vCenter=true&width=600&height=60&lines=Hello%2C+I%27m+Bruna+Lima" alt="Hello, I'm Bruna Lima" />
 </p>
@@ -36,7 +34,6 @@ Suggestions, corrections and topic requests are very welcome. Open an
 ## GitHub stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=BrunaLimaa&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="Languages Graph" />
   <img src="https://streak-stats.demolab.com?user=BrunaLimaa&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="Streak Graph" />
 </div>
 
@@ -47,5 +44,3 @@ Suggestions, corrections and topic requests are very welcome. Open an
   <a href="https://brunalimaa.github.io/cs/">CS Glossary</a> ·
   <a href="https://www.linkedin.com/in/brunarblima/">LinkedIn</a>
 </p>
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:0ADB3F,11:08D265,22:06C98B,33:04BFB1,44:02B6D7,55:00ADFD,66:4082D7,77:8057B2,88:BF2B8C,99:FF0066,100:FF0066&height=120&section=footer"/>
