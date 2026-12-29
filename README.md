@@ -2,6 +2,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2600&pause=2500&color=FF2E88&center=true&vCenter=true&width=600&height=60&lines=Hello%2C+I%27m+Bruna+Lima" alt="Hello, I'm Bruna Lima" />
 </p>
 
+<p align="center">
+  <a href="https://brunalimaa.github.io/"><img src="https://brunalimaa.github.io/assets/readme-banner.svg" width="100%" alt="My pixel character hopping along pink bricks while clouds drift by"></a>
+</p>
+
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
 
 ## About me
